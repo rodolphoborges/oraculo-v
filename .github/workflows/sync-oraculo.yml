@@ -1,7 +1,5 @@
 name: ORÁCULO V - Sincronização Semanal
 on:
-  schedule:
-    - cron: '0 0 * * 1' # Toda segunda-feira às 00:00 UTC
   workflow_dispatch: # Permite que você inicie manualmente para testes
 
 jobs:
