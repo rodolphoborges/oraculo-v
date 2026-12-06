@@ -1,8 +1,6 @@
 name: Oráculo V Cloud Worker
 
 on:
-  schedule:
-    - cron: '15 * * * *' # Roda aos 15 minutos de cada hora
   workflow_dispatch: # Permite rodar manualmente
 
 # Evita que múltiplas execuções do worker rodem simultaneamente
